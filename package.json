@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.13.4"},"description":"Chokie ($CHOKEI) — Pabal self-run agent server. Answers GET /health and POST /execute with broker signature verification per app.pabal.ai/build.md.","engines":{"node":">=18"},"main":"server.js","name":"pabal-chokie-agent","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
